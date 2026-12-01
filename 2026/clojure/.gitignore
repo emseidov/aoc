@@ -1,0 +1,8 @@
+/.cpcache
+/target
+/.nrepl-port
+/.prepl-port
+/.calva/output-window
+/.clj-kondo/.cache
+/.lsp/.cache
+/resources/*.txt

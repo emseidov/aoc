@@ -1,0 +1,15 @@
+{:tasks
+ {test {:doc "Run all tests"
+        :task (clojure "-X:test")}
+  repl {:doc "Start an nREPL with tests on the classpath"
+        :override-builtin true
+        :task (clojure "-M:test:nrepl")}
+  run {:doc "Run a solution, e.g. bb run 1 1"
+       :override-builtin true
+       :task (let [[day part] (map parse-long *command-line-args*)
+                   ns-name (format "aoc.day%02d" day)]
+               (clojure "-M" "-e"
+                        (format "(require '%s)
+                                  (println ((resolve '%s/part%d)
+                                            (slurp (clojure.java.io/resource \"day%02d.txt\"))))"
+                                ns-name ns-name part day)))}}}
