@@ -18,7 +18,7 @@ make it to the end and all the effort of setting up is worth it.
   [rant on pointless helpers](https://lore.kernel.org/lkml/CAHk-=wjLCqUUWd8DzG+xsOn-yVL0Q=O35U9D6j6=2DUWX52ghQ@mail.gmail.com/)
   started playing in my head, lol.)
 * What worked better was abstracting around the puzzle's own concepts, like `parse-ids` and
-  `ids-by-frequency`, which made the parts read almost like the puzzle itself.
+  `sort-ids-by-frequency`, which made the parts read almost like the puzzle itself.
 * The JS part of my brain got bumped again by how
   [`sort`](https://clojuredocs.org/clojure.core/sort) and
   [`sort-by`](https://clojuredocs.org/clojure.core/sort-by) work in Clojure compared to

@@ -10,7 +10,7 @@
        str/split-lines
        (map parse-long)))
 
-(defn ids-by-frequency
+(defn sort-ids-by-frequency
   "Returns the unique IDs in `ids`, from most to least frequent."
   [ids]
   (->> ids
@@ -23,7 +23,7 @@
   [input]
   (->> input
        parse-ids
-       ids-by-frequency
+       sort-ids-by-frequency
        (take 3)
        (reduce *)))
 
@@ -32,7 +32,7 @@
   [input]
   (->> input
        parse-ids
-       ids-by-frequency
+       sort-ids-by-frequency
        (take-last 3)
        (reduce *)))
 
