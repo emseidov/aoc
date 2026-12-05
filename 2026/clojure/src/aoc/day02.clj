@@ -8,9 +8,7 @@
 (defn parse-program
   "Parses `input` into a sequence of color instructions."
   [input]
-  (-> input
-      str/trim
-      (str/split #"")))
+  (-> input str/trim vec))
 
 (defn build-waypoints
   "Returns a waypoint string long enough for the robot to follow `program`."
@@ -33,7 +31,7 @@
 (defn rearrange-program
   "Reorders `program` so each instruction moves the robot as far as possible."
   [program]
-  (let [color-pattern-rank {"r" 6 "o" 1 "y" 2 "g" 3 "b" 4 "v" 5}]
+  (let [color-pattern-rank {\r 6 \o 1 \y 2 \g 3 \b 4 \v 5}]
     (sort-by color-pattern-rank > program)))
 
 (defn part1
