@@ -52,6 +52,20 @@
        calc-travel-distance))
 
 (comment
+  (require '[aoc.test-utils :refer [read-examples]])
+
+  (def examples (read-examples 2))
+
+  (part1 (examples 0)) ; => 16
+  (part1 (examples 1)) ; => 11
+  (part1 (examples 2)) ; => 30
+  (part1 (examples 3)) ; => 35
+
+  (part2 (examples 4)) ; => 32
+  (part2 (examples 5)) ; => 33
+  (part2 (examples 6)) ; => 55
+  (part2 (examples 7)) ; => 103
+
   (def input (slurp (io/resource "day02.txt")))
 
   (part1 input)

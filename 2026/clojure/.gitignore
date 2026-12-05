@@ -6,3 +6,4 @@
 /.clj-kondo/.cache
 /.lsp/.cache
 /resources/*.txt
+!/resources/*-example.txt

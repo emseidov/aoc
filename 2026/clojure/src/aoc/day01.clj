@@ -37,6 +37,13 @@
        (reduce *)))
 
 (comment
+  (require '[aoc.test-utils :refer [read-examples]])
+
+  (def example (first (read-examples 1)))
+
+  (part1 example) ; => 186276
+  (part2 example) ; => 193050
+
   (def input (slurp (io/resource "day01.txt")))
 
   (part1 input)
