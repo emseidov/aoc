@@ -1,9 +1,9 @@
 {:tasks
  {test {:doc "Run all tests"
-        :task (clojure "-X:test")}
+        :task (clojure "-X:test:dev")}
   repl {:doc "Start an nREPL with tests on the classpath"
         :override-builtin true
-        :task (clojure "-M:test:nrepl")}
+        :task (clojure "-M:test:dev")}
   run {:doc "Run a solution, e.g. bb run 1 1"
        :override-builtin true
        :task (let [[day part] (map parse-long *command-line-args*)

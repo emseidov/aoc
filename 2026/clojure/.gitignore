@@ -3,7 +3,8 @@
 /.nrepl-port
 /.prepl-port
 /.calva/output-window
-/.clj-kondo/.cache
+/.clj-kondo/*
+!/.clj-kondo/config.edn
 /.lsp/.cache
 /resources/*.txt
 !/resources/*-example.txt
