@@ -10,7 +10,7 @@
   [input]
   (-> input str/trim vec))
 
-(defn build-waypoints
+(defn make-waypoints
   "Returns a waypoint string long enough for the robot to follow `program`."
   [program]
   (->> color-pattern
@@ -20,7 +20,7 @@
 (defn calc-travel-distance
   "Returns the distance the robot travels following `program`."
   [program]
-  (let [waypoints (build-waypoints program)]
+  (let [waypoints (make-waypoints program)]
     (reduce (fn [travel-distance instruction]
               (str/index-of waypoints
                             instruction

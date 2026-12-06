@@ -8,8 +8,8 @@
 (deftest parse-program-test
   (is (= [\o \b \b \v \b] (day02/parse-program (examples 0)))))
 
-(deftest build-waypoints-test
-  (is (= "roygbvroygbv" (day02/build-waypoints [\o]))))
+(deftest make-waypoints-test
+  (is (= "roygbvroygbv" (day02/make-waypoints [\o]))))
 
 (deftest rearrange-program-test
   (is (= [\r \r \b \b \y \y]
