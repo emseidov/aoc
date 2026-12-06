@@ -29,7 +29,7 @@
             program)))
 
 (defn rearrange-program
-  "Reorders `program` so each instruction moves the robot as far as possible."
+  "Returns `program` reordered so each instruction moves the robot farthest."
   [program]
   (let [color-pattern-rank {\r 6 \o 1 \y 2 \g 3 \b 4 \v 5}]
     (sort-by color-pattern-rank > program)))
