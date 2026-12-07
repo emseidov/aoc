@@ -1,4 +1,4 @@
-(ns aoc.test-utils
+(ns aoc.test-util
   (:require [clojure.java.io :as io]
             [clojure.string :as str]))
 

@@ -1,6 +1,6 @@
 (ns aoc.day01-test
   (:require [aoc.day01 :as day01]
-            [aoc.test-utils :refer [read-examples]]
+            [aoc.test-util :refer [read-examples]]
             [clojure.test :refer [deftest is]]))
 
 (def example (first (read-examples 1)))

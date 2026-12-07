@@ -1,6 +1,6 @@
 (ns aoc.day03
   "Day 3: Foggy Forest."
-  (:require [clojure.core.matrix :as m]
+  (:require [aoc.util :as util]
             [clojure.java.io :as io]
             [clojure.string :as str]))
 
@@ -44,7 +44,7 @@
 (defn count-squares
   "Returns the number of squares in `tree-map`."
   [tree-map]
-  (->> (m/index-seq tree-map)
+  (->> (util/index-seq tree-map)
        (filter #(tree? tree-map %))
        (map #(count-squares-at tree-map %))
        (reduce +)))
@@ -57,7 +57,7 @@
       count-squares))
 
 (comment
-  (require '[aoc.test-utils :refer [read-examples]])
+  (require '[aoc.test-util :refer [read-examples]])
 
   (def examples (read-examples 3))
 

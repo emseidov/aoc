@@ -50,7 +50,7 @@
        calc-travel-distance))
 
 (comment
-  (require '[aoc.test-utils :refer [read-examples]])
+  (require '[aoc.test-util :refer [read-examples]])
 
   (def examples (read-examples 2))
 

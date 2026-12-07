@@ -37,7 +37,7 @@
        (reduce *)))
 
 (comment
-  (require '[aoc.test-utils :refer [read-examples]])
+  (require '[aoc.test-util :refer [read-examples]])
 
   (def example (first (read-examples 1)))
 
