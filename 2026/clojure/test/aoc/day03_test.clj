@@ -13,15 +13,35 @@
           [\# \. \. \. \#]]
          (day03/parse-map (examples 0)))))
 
-(deftest make-square-corners-test
-  (is (= [[1 2] [1 4] [3 4] [3 2]]
-         (day03/make-square-corners [1 2] 2))))
+(deftest tree?-test
+  (let [tree-map (day03/parse-map (examples 0))]
+    (are [pos tree?] (= tree? (day03/tree? tree-map pos))
+      [0 0] true
+      [0 1] false)))
+
+(deftest make-squares-at-test
+  (are [pos map-size include-rotated? square-count]
+       (= square-count
+          (count (day03/make-squares-at pos
+                                        map-size
+                                        :include-rotated? include-rotated?)))
+    [1 2] 5 false 2
+    [1 2] 5 true 5
+    [0 4] 5 true 0))
 
 (deftest square?-test
   (let [tree-map (day03/parse-map (examples 0))]
-    (are [corners expected] (= expected (day03/square? tree-map corners))
-      [[0 0] [4 0] [0 4] [4 4]] true
-      [[0 0] [1 0] [0 1] [1 1]] false)))
+    (are [corners square?] (= square? (day03/square? tree-map corners))
+      [[0 0] [0 4] [4 4] [4 0]] true
+      [[0 0] [0 1] [1 1] [1 0]] false)))
+
+(deftest count-squares-test
+  (are [example include-rotated? square-count]
+       (= square-count
+          (day03/count-squares (day03/parse-map example)
+                               :include-rotated? include-rotated?))
+    (examples 0) false 1
+    (examples 14) true 6))
 
 (deftest part1-test
   (are [example square-count] (= square-count (day03/part1 example))
@@ -35,3 +55,14 @@
     (examples 7) 2
     (examples 8) 5
     (examples 9) 30))
+
+(deftest part2-test
+  (are [example square-count] (= square-count (day03/part2 example))
+    (examples 10) 1
+    (examples 11) 1
+    (examples 12) 1
+    (examples 13) 1
+    (examples 14) 6
+    (examples 15) 6
+    (examples 16) 5
+    (examples 17) 196))

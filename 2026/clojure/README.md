@@ -12,6 +12,7 @@ I learned along the way.
 |----:|------|--------|-------|
 | 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [source](src/aoc/day01.clj) | [notes](docs/day01.md) |
 | 2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [source](src/aoc/day02.clj) | [notes](docs/day02.md) |
+| 3 | [Foggy Forest](https://adventofcode.com/2026/day/3) | [source](src/aoc/day03.clj) | [notes](docs/day03.md) |
 
 ## Requirements
 
